@@ -1,0 +1,51 @@
+{
+  "name": "transalvador-grid",
+  "version": "1.0.0",
+  "description": "Grade pública de câmeras da Transalvador",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "electron .",
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder --win",
+    "dist:portable": "electron-builder --win portable",
+    "test": "node --test tests/layout.test.js",
+    "lint": "node --check src/main.js && node --check src/layout.js && node --check src/preload.js && node --check public/multiview/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NathanD3V1/transalvador-grid.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/NathanD3V1/transalvador-grid/issues"
+  },
+  "homepage": "https://github.com/NathanD3V1/transalvador-grid#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "br.gov.transalvador.multiview",
+    "productName": "Transalvador MultiView",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "public/multiview/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "artifactName": "${productName}-${version}-${arch}.${ext}"
+    }
+  }
+}

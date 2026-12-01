@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transalvador MultiView</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header id="toolbar">
+    <h1>Transalvador MultiView</h1>
+    <label>Painéis
+      <select id="panel-count">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="4" selected>4</option>
+        <option value="6">6</option>
+        <option value="8">8</option>
+      </select>
+    </label>
+    <button id="apply-grid" type="button">Aplicar grade</button>
+    <button id="reload-all" type="button">Recarregar todos</button>
+    <button id="clear-all" type="button">Limpar sessões</button>
+    <button id="fullscreen" type="button">Tela cheia</button>
+    <label>Layout
+      <select id="layout-mode">
+        <option value="auto">Automático</option>
+        <option value="manual">Manual</option>
+      </select>
+    </label>
+    <button id="lock-grid" type="button" aria-pressed="false">Bloquear grade</button>
+    <div class="indicators">
+      <span id="active-count">4 ativos</span>
+      <span id="memory-count">Memória: —</span>
+    </div>
+  </header>
+  <main id="grid" aria-live="polite"></main>
+  <script src="./app.js"></script>
+</body>
+</html>

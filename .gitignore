@@ -1,0 +1,12 @@
+node_modules/
+data/*
+!data/.gitkeep
+data/auth-state.json
+data/sessions/
+.env
+playwright/.auth/
+*.har
+*.log
+test-results
+playwright-report
+dist/
